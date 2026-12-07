@@ -1,0 +1,20 @@
+{
+  "name": "parameter_expansion_patched",
+  "package": "parameter-expansion-patched",
+  "version": "1.0.0",
+  "title": "مكتبة parameter_expansion_patched — مكتبة parameter_expansion للغة APL للغة APL",
+  "description": "مكتبة parameter_expansion للغة APL. كلمات عربية للغة APL تلف حزمة parameter_expansion.",
+  "entry": "parameter_expansion_patched_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "parameter-expansion-patched"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "parameter_expansion_patched"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-parameter_expansion_patched"
+}
