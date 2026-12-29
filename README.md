@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة parameter_expansion_patched للغة APL
 
 مكتبة parameter_expansion للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `parameter_expansion`.
